@@ -23,13 +23,13 @@ social: false # includes social icons at the bottom of the page
 
 I am a Teaching Professor with the [Software and Societal Systems Department](https://s3d.cmu.edu/), in the [School of Computer Science](https://www.cs.cmu.edu/) at [Carnegie Mellon University](https://www.cmu.edu/), where I am also the Associate Department Head for Education.
 
-I teach software engineering focused classes. For more information about my teaching, see the [courses I have taught](/teaching/).
+I teach software engineering focused classes. For more information about my teaching, see the [courses I have taught]({{ '/teaching/' | relative_url }}).
 
 My research is focused on making the world better for developers. Currently one area of interest for me is investigating flaky tests.
 
 <BR><BR><BR>
 {% if site.announcements.enabled %}
-## [news](/news/)
+## [news]({{ '/news/' | relative_url }})
 {% include news.liquid limit=true %}
 {% endif %}
 

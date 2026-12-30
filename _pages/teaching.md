@@ -11,9 +11,15 @@ Links to the different courses I have taught over the years.
 
 | Semester | Course | Title |
 |---|---|---|
-| Spring 2026 | 17-200 | Introduction to Software Construction |
+| Spring 2027 | 17-200 | Ethics and Policy Issues in Computing |
+| Spring 2027 | 17-313 | Foundations of Software Engineering |
+| Spring 2027 | 17-678 | Preceptorship in AI-Augmented Software Engineering |
+| Fall 2026 | 17-200 | Ethics and Policy Issues in Computing |
+| Fall 2026 | 17-313 | Foundations of Software Engineering |
+| Fall 2026 | 17-678 | Preceptorship in AI-Augmented Software Engineering |
+| Spring 2026 | 17-200 | Ethics and Policy Issues in Computing |
 | Spring 2026 | 17-313 | Foundations of Software Engineering |
-| Fall 2025 | 17-200 | Introduction to Software Construction |
+| Fall 2025 | 17-200 | Ethics and Policy Issues in Computing |
 | Fall 2025 | 15-890 | Computer Science Pedagogy |
 | Fall 2025 | 17-313 | Foundations of Software Engineering |
 | Spring 2025 | 17-313 | Foundations of Software Engineering |
@@ -32,6 +38,7 @@ Links to the different courses I have taught over the years.
 | Fall 2022 | 17-623 | Quality Assurance |
 | Spring 2022 | 17-950 | Crafting Software |
 | Spring 2022 | 17-356 | Software Engineering for Startups |
+| Spring 2022 | 17-413 | Software Engineering Practicum |
 | Spring 2022 | 15-890 | CS Pedagogy |
 | Fall 2021 | 17-313 | Foundations of Software Engineering |
 | Fall 2021 | 17-625 | Design Patterns & API Design |
